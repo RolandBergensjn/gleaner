@@ -1,0 +1,25 @@
+[
+  {
+    "Author": "Glamour-Sammlung",
+    "Name": "Gleaner (Ultimate) – Beta",
+    "InternalName": "GlamourSammlung",
+    "AssemblyVersion": "0.1.73.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "Punchline": "Beta 0.1.73. Collections, duties, jobs and MSQ progress.",
+    "Description": "One-time beta snapshot. Track glamour, collectibles, duty clears, jobs and main scenario quests. English and German. Open with /prismofglam or /glamsammlung. Reads extra item and duty sources when Collections is installed separately.",
+    "Tags": [
+      "beta",
+      "glamour",
+      "collections",
+      "duties",
+      "msq"
+    ],
+    "RepoUrl": "https://github.com/RolandBergensjn/gleaner",
+    "IconUrl": "https://github.com/RolandBergensjn/gleaner/releases/download/gleaner-beta-0.1.73/Gleaner-Beta-Icon.png",
+    "DownloadLinkInstall": "https://github.com/RolandBergensjn/gleaner/releases/download/gleaner-beta-0.1.73/Gleaner-Beta-0.1.73.zip",
+    "DownloadLinkUpdate": "https://github.com/RolandBergensjn/gleaner/releases/download/gleaner-beta-0.1.73/Gleaner-Beta-0.1.73.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false
+  }
+]
